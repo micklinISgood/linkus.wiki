@@ -1,5 +1,17 @@
 Welcome to the linkus wiki!
 ### api
+#### LinkusUser
+```sql
+[POST]
+request
+{
+   "data":""
+}
+response
+{
+  200
+}
+```
 #### GetLinkusUser
 ```sql
 [POST]
@@ -24,6 +36,21 @@ response
       "nearby_id":"XX",
       "education":"XX"
    }]
+}
+```
+#### LinkusUserAct
+```sql
+[POST]
+request
+{
+   "id":"xx", 
+   "cand":"xx",
+   "rnak":"0"
+}
+response
+{
+  "statusCode": 200,
+  "matched_id0":"x"
 }
 ```
 
